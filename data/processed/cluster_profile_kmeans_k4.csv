@@ -1,0 +1,5 @@
+cluster,Listings,Median_Price,Median_Area,Median_Bedrooms,Median_Bathrooms,Common_Property_Type,Common_City,Common_Town,Common_Completion,Percentage,Segment
+0,1617,10000000.0,136.0,3.0,2.0,Chalet,North Coast,Ras Al Hekma,completed,9.051217464315702,North Coast Chalets
+1,9904,6717956.0,150.0,3.0,3.0,Apartment,Cairo,New Cairo City,completed,55.43800727679821,Cairo Apartments
+2,1126,6940000.0,91.0,2.0,1.0,Apartment,Red Sea,Hurghada,off_plan_primary,6.30282675622726,Hurghada Apartments
+3,5218,23350000.0,300.0,4.0,4.0,Villa,Cairo,New Cairo City,completed,29.20794850265883,Cairo Villas
