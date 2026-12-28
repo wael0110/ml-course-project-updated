@@ -1,0 +1,19 @@
+{
+  "winner": "XGBoost",
+  "xgb_params": {
+    "colsample_bytree": 0.4,
+    "learning_rate": 0.03,
+    "max_depth": 10,
+    "n_estimators": 800,
+    "random_state": 42,
+    "subsample": 0.8
+  },
+  "range_log_q10": -0.3470769607778553,
+  "range_log_q90": 0.3513317469358971,
+  "test_coverage": 0.8050670640834575,
+  "median_ape": 0.15506050000000138,
+  "test_r2_log": 0.8701717082559495,
+  "test_mae_egp": 3648482.7026825626,
+  "n_train": 13339,
+  "n_test": 3355
+}
